@@ -1,0 +1,16 @@
+{
+ "entity.watcher.watcher": "The Watcher",
+ "item.watcher.watcher_spawn_egg": "Watcher Spawn Egg",
+ "watcher.msg.start": "The hut is yours. Do not go deep into the forest.",
+ "watcher.msg.phase2": "It has learned where you sleep.",
+ "watcher.msg.phase3": "It is done watching. Now it hunts.",
+ "watcher.msg.phase4": "It knows you well enough.",
+ "watcher.msg.knock": "Someone is knocking...",
+ "watcher.msg.leash": "The forest leads you back to the hut.",
+ "subtitles.watcher.breath": "Heavy breathing",
+ "subtitles.watcher.knock": "Knocking",
+ "subtitles.watcher.growl": "Growling",
+ "subtitles.watcher.scream": "Screech",
+ "subtitles.watcher.heart": "Heartbeat",
+ "subtitles.watcher.ignite": "Flame crackles"
+}

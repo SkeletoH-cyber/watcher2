@@ -1,0 +1,4 @@
+{"schemaVersion":1,"id":"watcher","version":"${version}","name":"The Watcher","description":"Dark forest horror. It is learning you.",
+"environment":"*","entrypoints":{"main":["dev.watcher.Watcher"],"client":["dev.watcher.client.WatcherClient"]},
+"mixins":[{"config":"watcher.mixins.json","environment":"client"}],
+"depends":{"fabricloader":">=0.16.0","minecraft":"1.21.1","java":">=21","fabric-api":"*"}}

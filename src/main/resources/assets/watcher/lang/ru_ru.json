@@ -1,0 +1,16 @@
+{
+ "entity.watcher.watcher": "Наблюдатель",
+ "item.watcher.watcher_spawn_egg": "Яйцо призыва Наблюдателя",
+ "watcher.msg.start": "Хижина твоя. Не уходи глубоко в лес.",
+ "watcher.msg.phase2": "Оно запомнило, где ты спишь.",
+ "watcher.msg.phase3": "Оно насмотрелось. Теперь оно охотится.",
+ "watcher.msg.phase4": "Теперь оно знает тебя достаточно.",
+ "watcher.msg.knock": "Кто-то стучит...",
+ "watcher.msg.leash": "Лес приводит тебя обратно к хижине.",
+ "subtitles.watcher.breath": "Тяжёлое дыхание",
+ "subtitles.watcher.knock": "Стук",
+ "subtitles.watcher.growl": "Рычание",
+ "subtitles.watcher.scream": "Визг",
+ "subtitles.watcher.heart": "Сердцебиение",
+ "subtitles.watcher.ignite": "Треск огня"
+}
